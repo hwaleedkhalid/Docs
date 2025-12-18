@@ -1,5 +1,5 @@
 # Overview
-The Orion Intelligence Login page provides authorized access to the Orion Intelligence platform. It is designed to allow registered users to access the platform and proceed to the Orion Intelligence dashboard, where different types of monitoring and intelligence services are available.
+The Orion Intelligence Login page (https://try.orionintelligence.org/login) provides authorized access to the Orion Intelligence platform. It is designed to allow registered users to access the platform and proceed to the Orion Intelligence dashboard, where different types of monitoring and intelligence services are available.
 
 The page also provides a demo option for users with smaller screen sizes (e.g., mobile devices), allowing them to explore the platform before completing registration.
 # Page Sections
@@ -45,8 +45,8 @@ The footer section displays:
 - Copyright information
 - Product branding and ownership details
 
-# Conclusion
-The Orion Intelligence Login Page is designed to provide a secure and user-friendly entry point into the platform. By offering clear navigation, a structured authentication flow, and an informative layout, it enables users to access the system efficiently and professionally.
+
+
 
 
 
