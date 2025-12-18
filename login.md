@@ -40,12 +40,13 @@ A visual preview of the Orion Intelligence dashboard is displayed alongside the 
 
 The preview is informational and helps users understand the platform’s scope before logging in and displayed only on large screen (i.e. Leptop/tablet)
 
-## Footer
+## 5. Footer
 The footer section displays:
 - Copyright information
 - Product branding and ownership details
 
 # Conclusion
 The Orion Intelligence Login Page is designed to provide a secure and user-friendly entry point into the platform. By offering clear navigation, a structured authentication flow, and an informative layout, it enables users to access the system efficiently and professionally.
+
 
 
